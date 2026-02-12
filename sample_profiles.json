@@ -1,0 +1,6 @@
+[
+  {"name":"Alice Student","age":20,"occupation":"student","location":"City"},
+  {"name":"Bob Young","age":17,"occupation":"student","location":"City"},
+  {"name":"Carol Senior","age":70,"occupation":"retiree","location":"Town"},
+  {"name":"Dan Employee","age":35,"occupation":"engineer","location":"City"}
+]

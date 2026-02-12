@@ -1,0 +1,14 @@
+Sample Policy: Student Discount Policy
+Effective Date: January 1, 2024
+
+Definitions:
+"Student" means a person enrolled in an accredited educational institution on a full-time basis.
+"Discount" means a reduction in the regular price offered to eligible persons.
+
+Policy:
+1. Eligibility: Individuals who are students aged 18-25 are eligible for a 15% discount.
+2. Applicants under 18 may be eligible with parental consent.
+3. Employees and contractors are not eligible for student discounts.
+4. The company may suspend discounts for users found to be abusing the program.
+5. Penalty: False statements to obtain a discount may lead to disqualification and recovery of funds.
+6. Residents of restricted regions are not eligible. Residency will be verified by address.
